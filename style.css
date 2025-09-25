@@ -6,7 +6,7 @@
 body {
   min-height: 100vh;
   color: #48556a;
-  padding: 8px;
+
   font-family: Manrope, sans-serif;
   font-size: 13px;
   font-weight: 700;
@@ -24,7 +24,6 @@ body {
   align-items: center;
   justify-content: center;
   background-color: #ecf2f8;
-  /* padding: 16px; */
 }
 .main-content {
   width: 730px;
@@ -119,7 +118,6 @@ h2 {
   display: none;
 }
 .tooltip-text {
-  width: 62px;
   color: #9daec2;
   font-weight: 500;
   letter-spacing: 5px;
@@ -144,7 +142,7 @@ h2 {
 
 @media screen and (max-width: 800px) {
   .main-content {
-    width: 100%;
+    width: 327px;
     align-items: center;
     flex-direction: column;
     justify-content: center;
@@ -161,8 +159,6 @@ h2 {
     font-size: 16px;
   }
   .content-container {
-    /* padding-left: 32px;
-    padding-right: 32px; */
     padding: 32px 36px 20px;
   }
   .footer {
@@ -174,7 +170,7 @@ h2 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 32px;
+    padding: 20px 32px;
     border-bottom-left-radius: 16px;
     border-bottom-right-radius: 16px;
   }
@@ -195,7 +191,17 @@ h2 {
     align-items: center;
     padding: 8px;
     border-radius: 50%;
+    border: 0;
+    width: 32px;
+    height: 32px;
   }
+  .icon-mobile:hover {
+    cursor: pointer;
+    border-radius: 50%;
+    color: #ffffff;
+    background-color: #6e8098;
+  }
+
   .actions-mobile {
     display: flex;
     justify-content: center;
